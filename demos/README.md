@@ -17,3 +17,4 @@
 | 4.1 | Giving the help-desk assistant tools | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fastbatchai/helpdesk-assistant/blob/main/demos/notebooks/4.1_tool_calling.ipynb) |
 | 4.3 | Watch the window | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fastbatchai/helpdesk-assistant/blob/main/demos/notebooks/4.3_context_engineering.ipynb) |
 | 4.4 | An IT agent in Dify: tools, instructions and skills | [Guide](guides/4.4_dify_agent.md) |
+| 4.5 | A help-desk team in Dify | [Guide](guides/4.5_dify_team.md) |
